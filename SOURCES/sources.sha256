@@ -1,0 +1,5 @@
+65340bfef744c18bec52b71cdb7906cb7ea81f6877b9dbf4e408f70ff97980ac  fstrm-0.6.1-Fix-CLANG_WARNING.patch
+3935119ac6bdf3f8ddfed66e8c2a05a1bd5c375cc6973e066b4068d3ed67db77  fstrm-0.6.1-Fix-deadcode-and-check-return-code.patch
+031442d14e963d916302a0d6bb4148a198f9fab1366b1bd3148f9a551cebe9dd  fstrm-0.6.1-Invalid-dereference.patch
+e640ca166dc696a36e690d4256cd547e607e8275e93fffc87b710f53b70e1216  fstrm-0.6.1-Possible-resource-leak-fix.patch
+bca4ac1e982a2d923ccd24cce2c98f4ceeed5009694430f73fc0dcebca8f098f  fstrm-0.6.1.tar.gz

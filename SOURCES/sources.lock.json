@@ -1,0 +1,90 @@
+{
+  "counts": {
+    "patches": 4,
+    "sources": 1,
+    "total": 5
+  },
+  "items": [
+    {
+      "dst_name": "fstrm-0.6.1.tar.gz",
+      "gost12": "ec293c11721c1e7f1097f7e802dd7aac2d2fda71d1e337bf5bf90346ee28a498",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "fstrm-0.6.1.tar.gz",
+      "remote_url": "https://dl.farsightsecurity.com/dist/fstrm/fstrm-0.6.1.tar.gz",
+      "sha256": "bca4ac1e982a2d923ccd24cce2c98f4ceeed5009694430f73fc0dcebca8f098f",
+      "size": 471218,
+      "token": "https://dl.farsightsecurity.com/dist/fstrm/fstrm-0.6.1.tar.gz",
+      "wanted": "fstrm-0.6.1.tar.gz"
+    },
+    {
+      "dst_name": "fstrm-0.6.1-Fix-deadcode-and-check-return-code.patch",
+      "gost12": "7ee89be0404ba3fb244f2f86b6321e2ec178695c3f305d81f7cc4c46e3ac71cd",
+      "index": 1,
+      "kind": "Patch",
+      "pool_path": "fstrm-0.6.1-Fix-deadcode-and-check-return-code.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Fix-deadcode-and-check-return-code.patch",
+      "sha256": "3935119ac6bdf3f8ddfed66e8c2a05a1bd5c375cc6973e066b4068d3ed67db77",
+      "size": 1928,
+      "token": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Fix-deadcode-and-check-return-code.patch",
+      "wanted": "fstrm-0.6.1-Fix-deadcode-and-check-return-code.patch"
+    },
+    {
+      "dst_name": "fstrm-0.6.1-Invalid-dereference.patch",
+      "gost12": "ed8012a0035f3a27c5137d340a8559b0b1d0dac63b5f7bb84cdbb1b342ee140d",
+      "index": 2,
+      "kind": "Patch",
+      "pool_path": "fstrm-0.6.1-Invalid-dereference.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Invalid-dereference.patch",
+      "sha256": "031442d14e963d916302a0d6bb4148a198f9fab1366b1bd3148f9a551cebe9dd",
+      "size": 2707,
+      "token": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Invalid-dereference.patch",
+      "wanted": "fstrm-0.6.1-Invalid-dereference.patch"
+    },
+    {
+      "dst_name": "fstrm-0.6.1-Possible-resource-leak-fix.patch",
+      "gost12": "f9e0116531c8ab32f19481be21d0b5354e1339c70913b55059c76c34db9f857f",
+      "index": 3,
+      "kind": "Patch",
+      "pool_path": "fstrm-0.6.1-Possible-resource-leak-fix.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Possible-resource-leak-fix.patch",
+      "sha256": "e640ca166dc696a36e690d4256cd547e607e8275e93fffc87b710f53b70e1216",
+      "size": 1494,
+      "token": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Possible-resource-leak-fix.patch",
+      "wanted": "fstrm-0.6.1-Possible-resource-leak-fix.patch"
+    },
+    {
+      "dst_name": "fstrm-0.6.1-Fix-CLANG_WARNING.patch",
+      "gost12": "e1f002e65ff80021a517ed3b14ce442cc24dc36893338dff4e58b4b843bbe8ca",
+      "index": 4,
+      "kind": "Patch",
+      "pool_path": "fstrm-0.6.1-Fix-CLANG_WARNING.patch",
+      "remote_url": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Fix-CLANG_WARNING.patch",
+      "sha256": "65340bfef744c18bec52b71cdb7906cb7ea81f6877b9dbf4e408f70ff97980ac",
+      "size": 3321,
+      "token": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Fix-CLANG_WARNING.patch",
+      "wanted": "fstrm-0.6.1-Fix-CLANG_WARNING.patch"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "fstrm",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.6.1-1",
+    "name": "fstrm",
+    "release": "1",
+    "version": "0.6.1"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "fstrm.spec",
+    "gost12": "312d6d68ab6f15ec7537081f2b5426d023ce33e657be7da044056d00ab0c9a36",
+    "preprocessed_sha256": "150807eacd1bff5cca7a4503a19c61b325a9266d2ad4485a5ca0e8015f77ffa8",
+    "sha256": "1a0ae31a21010c4a6d4bf3df460bca7b3d603954b7499fdef747e6f25fa4f22f"
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/farsightsec/fstrm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND NTP"
+          }
+        }
+      ],
+      "name": "fstrm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fstrm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.6.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1a0ae31a21010c4a6d4bf3df460bca7b3d603954b7499fdef747e6f25fa4f22f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e63fe2b9221f2ebcd5ada012f734590e4cf802c0380d394247256251a7991e54"
+        }
+      ],
+      "purl": "pkg:rpm/fstrm@0.6.1-1",
+      "type": "library",
+      "version": "0.6.1-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "bca4ac1e982a2d923ccd24cce2c98f4ceeed5009694430f73fc0dcebca8f098f"
+        }
+      ],
+      "name": "fstrm-0.6.1.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://dl.farsightsecurity.com/dist/fstrm/fstrm-0.6.1.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fstrm-0.6.1.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3935119ac6bdf3f8ddfed66e8c2a05a1bd5c375cc6973e066b4068d3ed67db77"
+        }
+      ],
+      "name": "fstrm-0.6.1-Fix-deadcode-and-check-return-code.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Fix-deadcode-and-check-return-code.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fstrm-0.6.1-Fix-deadcode-and-check-return-code.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "031442d14e963d916302a0d6bb4148a198f9fab1366b1bd3148f9a551cebe9dd"
+        }
+      ],
+      "name": "fstrm-0.6.1-Invalid-dereference.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Invalid-dereference.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fstrm-0.6.1-Invalid-dereference.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e640ca166dc696a36e690d4256cd547e607e8275e93fffc87b710f53b70e1216"
+        }
+      ],
+      "name": "fstrm-0.6.1-Possible-resource-leak-fix.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Possible-resource-leak-fix.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fstrm-0.6.1-Possible-resource-leak-fix.patch"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "65340bfef744c18bec52b71cdb7906cb7ea81f6877b9dbf4e408f70ff97980ac"
+        }
+      ],
+      "name": "fstrm-0.6.1-Fix-CLANG_WARNING.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://src.fedoraproject.org/rpms/fstrm/raw/rawhide/f/fstrm-0.6.1-Fix-CLANG_WARNING.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fstrm-0.6.1-Fix-CLANG_WARNING.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/farsightsec/fstrm"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT AND NTP"
+          }
+        }
+      ],
+      "name": "fstrm",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fstrm"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.6.1-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1a0ae31a21010c4a6d4bf3df460bca7b3d603954b7499fdef747e6f25fa4f22f"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e63fe2b9221f2ebcd5ada012f734590e4cf802c0380d394247256251a7991e54"
+        }
+      ],
+      "purl": "pkg:rpm/fstrm@0.6.1-1",
+      "type": "library",
+      "version": "0.6.1-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
